@@ -1,0 +1,196 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{36F42B2E-8686-4FB1-988E-82B9B5AFFA46}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>libb</RootNamespace>
+    <AssemblyName>libb</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup>
+    <StartupObject />
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Admin.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Admin.Designer.cs">
+      <DependentUpon>Admin.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Configuration.cs" />
+    <Compile Include="Bookdashboard.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Bookdashboard.Designer.cs">
+      <DependentUpon>Bookdashboard.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Editmember.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Editmember.Designer.cs">
+      <DependentUpon>Editmember.cs</DependentUpon>
+    </Compile>
+    <Compile Include="deletemember.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="deletemember.Designer.cs">
+      <DependentUpon>deletemember.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ViewMember.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ViewMember.Designer.cs">
+      <DependentUpon>ViewMember.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Addb.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Addb.Designer.cs">
+      <DependentUpon>Addb.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Editbook.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Editbook.Designer.cs">
+      <DependentUpon>Editbook.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Delete.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Delete.Designer.cs">
+      <DependentUpon>Delete.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ViewBook.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ViewBook.Designer.cs">
+      <DependentUpon>ViewBook.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Memberdashboard.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Memberdashboard.Designer.cs">
+      <DependentUpon>Memberdashboard.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Addmem.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Addmem.Designer.cs">
+      <DependentUpon>Addmem.cs</DependentUpon>
+    </Compile>
+    <Compile Include="IssueBookForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="IssueBookForm.Designer.cs">
+      <DependentUpon>IssueBookForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Login.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Login.Designer.cs">
+      <DependentUpon>Login.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="ReportsForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ReportsForm.Designer.cs">
+      <DependentUpon>ReportsForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ReturnBookForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ReturnBookForm.Designer.cs">
+      <DependentUpon>ReturnBookForm.cs</DependentUpon>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Admin.resx">
+      <DependentUpon>Admin.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Bookdashboard.resx">
+      <DependentUpon>Bookdashboard.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Editmember.resx">
+      <DependentUpon>Editmember.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="deletemember.resx">
+      <DependentUpon>deletemember.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ViewMember.resx">
+      <DependentUpon>ViewMember.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Addb.resx">
+      <DependentUpon>Addb.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Editbook.resx">
+      <DependentUpon>Editbook.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Delete.resx">
+      <DependentUpon>Delete.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ViewBook.resx">
+      <DependentUpon>ViewBook.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Memberdashboard.resx">
+      <DependentUpon>Memberdashboard.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Addmem.resx">
+      <DependentUpon>Addmem.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="IssueBookForm.resx">
+      <DependentUpon>IssueBookForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Login.resx">
+      <DependentUpon>Login.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReportsForm.resx">
+      <DependentUpon>ReportsForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReturnBookForm.resx">
+      <DependentUpon>ReturnBookForm.cs</DependentUpon>
+    </EmbeddedResource>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>
